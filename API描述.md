@@ -17,6 +17,9 @@ var rt = cordova.require("com.tangide.cantk.CantkRuntime");
 
 * *createSoundMusic(url, onload, onerror)* 创建一个音乐对象，用于播放游戏音乐。音乐对象实现了HTML5 Audio中的部分接口: play/pause/stop。
 
-* *createSingleLineTextEditor()* 创建一个单行编辑器。
+* *createSingleLineTextEditor()* 创建一个单行编辑器。创建一个就行了，根据需要显示/隐藏，移动位置/改变大小。
 
-* *createMultiLineTextEditor()* 创建一个多行编辑器。
+* *createMultiLineTextEditor()* 创建一个多行编辑器。创建一个就行了，根据需要显示/隐藏，移动位置/改变大小。
+
+### TextEditor的API
+
