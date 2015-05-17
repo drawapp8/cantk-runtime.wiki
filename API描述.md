@@ -23,3 +23,13 @@ var rt = cordova.require("com.tangide.cantk.CantkRuntime");
 
 ### TextEditor的API
 
+* *move(x,y)* 设置TextEditor的位置。
+* *resize(w,h)* 设置TextEditor的大小。
+* *setInputType(inputType)* 设置TextEditor的输入类型。
+* *setFontSize(fontSize)* 设置TextEditor的字体大小。
+* *setText(text)* 设置TextEditor的内容。
+* *getText()* 获取TextEditor的内容。
+* *setOnChangedHandler(onChanged)* 监听TextEditor的内容变化事件。
+* *show()* 显示TextEditor。显示前请先设置好相关参数。
+* *hide()* 隐藏TextEditor。
+
